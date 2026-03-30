@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Restoran - Book A Table</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0c0c0c;
+      color: white;
+      line-height: 1.6;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #121212;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      color: #f39c12;
+      font-size: 28px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f39c12;
+    }
+
+    .btn-book {
+      background-color: #f39c12;
+      padding: 10px 20px;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn-book:hover {
+      background-color: #e08e0b;
+    }
+
+    /* Book A Table Section */
+    .book-table {
+      padding: 50px 20px;
+      background-color: #1a1a1a;
+      min-height: calc(100vh - 80px);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+    }
+
+    .book-table h2 {
+      font-size: 40px;
+      margin-bottom: 40px;
+      color: #f39c12;
+    }
+
+    .booking-form {
+      max-width: 600px;
+      width: 100%;
+      padding: 20px;
+      background-color: #2c2c2c;
+      border-radius: 10px;
+      box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+    .booking-form input,
+    .booking-form select {
+      width: 100%;
+      padding: 15px;
+      margin-bottom: 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #3a3a3a;
+      color: white;
+      font-size: 16px;
+    }
+
+    .booking-form input::placeholder,
+    .booking-form select {
+      color: #bbb;
+    }
+
+    .booking-form select option {
+      background-color: #3a3a3a;
+      color: white;
+    }
+
+    .booking-form button {
+      background-color: #f39c12;
+      color: white;
+      padding: 15px 30px;
+      border: none;
+      border-radius: 5px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+
+    .booking-form button:hover {
+      background-color: #e08e0b;
+    }
+
+    /* Responsive */
+    @media (max-width: 992px) {
+      .book-table h2 {
+        font-size: 36px;
+      }
+
+      nav {
+        padding: 15px 30px;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .nav-links a,
+      .btn-book {
+        width: 100%;
+        text-align: center;
+        padding: 8px 0;
+      }
+
+      .book-table {
+        padding: 30px 15px;
+      }
+
+      .book-table h2 {
+        font-size: 32px;
+        margin-bottom: 30px;
+      }
+
+      .booking-form {
+        padding: 15px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .book-table h2 {
+        font-size: 28px;
+      }
+
+      .booking-form input,
+      .booking-form select,
+      .booking-form button {
+        padding: 12px;
+        font-size: 15px;
+      }
+
+      nav {
+        padding: 10px 15px;
+      }
+
+      .logo {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <a href="index.html" class="logo">🍴 Restoran</a>
+    <div class="nav-links">
+      <a href="home.html">home</a>
+      <a href="menu.html">Menu</a>
+      <a href="contect.html">Contact</a>
+    </div>
+    <a href="booktable.html" class="btn-book">Book A Table</a>
+  </nav>
+
+  <section class="book-table" id="book">
+    <h2>Book A Table</h2>
+    <div class="booking-form">
+      <form action="#" method="post">
+        <input type="text" name="name" placeholder="Your Name" required />
+        <input type="email" name="email" placeholder="Your Email" required />
+        <input type="tel" name="phone" placeholder="Phone Number" required />
+        <select name="people" required>
+          <option value="">Number of People</option>
+          <option value="1">1 Person</option>
+          <option value="2">2 People</option>
+          <option value="3">3 People</option>
+          <option value="4">4 People</option>
+          <option value="5+">5+ People</option>
+        </select>
+        <button type="submit">Book Table</button>
+      </form>
+    </div>
+  </section>
+</body>
+
+</html>

@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restoran - Delicious Meal</title>
+  <style>
+    /* General Styles */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #0c0c0c;
+      color: white;
+      line-height: 1.6;
+    }
+
+    /* Navigation Bar */
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 50px;
+      background-color: #121212;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      color: #f39c12;
+      font-size: 28px;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 20px;
+    }
+
+
+    .nav-links a {
+      color: white;
+      text-decoration: none;
+      font-size: 17px;
+      transition: color 0.3s ease;
+    }
+
+    .nav-links a:hover {
+      color: #f39c12;
+    }
+
+    .btn-book {
+      background-color: #f39c12;
+      padding: 10px 20px;
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      transition: background-color 0.3s ease;
+      /* Smooth hover effect */
+    }
+
+    .btn-book:hover {
+      background-color: #e08e0b;
+    }
+
+    /* Hero Section */
+    .hero {
+      display: flex;
+      align-items: center;
+      justify-content: space-around;
+      /* Use space-around for better distribution */
+      padding: 50px;
+      flex-wrap: wrap;
+      min-height: calc(100vh - 80px);
+      text-align: center;
+      /* Center text by default for mobile */
+    }
+
+    .hero-text {
+      max-width: 500px;
+      margin-bottom: 30px;
+      /* Add margin for spacing on smaller screens */
+    }
+
+    .hero-text h1 {
+      font-size: 56px;
+      /* Larger heading */
+      margin-bottom: 25px;
+      line-height: 1.2;
+    }
+
+    .hero-text p {
+      font-size: 18px;
+      /* Slightly larger paragraph */
+      margin-bottom: 40px;
+    }
+
+    .hero-text .btn-menu {
+      background-color: #f39c12;
+      padding: 15px 30px;
+      /* Larger button */
+      color: white;
+      text-decoration: none;
+      border-radius: 5px;
+      font-weight: bold;
+      font-size: 18px;
+      /* Larger font */
+      transition: background-color 0.3s ease;
+    }
+
+    .hero-text .btn-menu:hover {
+      background-color: #e08e0b;
+    }
+
+    .hero-image {
+      display: flex;
+      /* Use flex to center image if needed */
+      justify-content: center;
+      align-items: center;
+      max-width: 500px;
+      /* Constrain image width */
+    }
+
+    .hero-image img {
+      max-width: 100%;
+      height: auto;
+      /* Maintain aspect ratio */
+      border-radius: 10px;
+      box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    /* Responsive Adjustments */
+    @media (max-width: 992px) {
+      .hero {
+        flex-direction: column;
+        padding: 30px;
+      }
+
+      .hero-text {
+        margin-bottom: 40px;
+        max-width: 100%;
+      }
+
+      .hero-image {
+        max-width: 100%;
+      }
+
+      .hero-text h1 {
+        font-size: 48px;
+      }
+
+      nav {
+        padding: 15px 30px;
+      }
+
+      .nav-links {
+        gap: 15px;
+      }
+    }
+
+    @media (max-width: 768px) {
+      nav {
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px 20px;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        gap: 10px;
+      }
+
+      .nav-links a,
+      .btn-book {
+        width: 100%;
+        text-align: center;
+        padding: 8px 0;
+      }
+
+      .hero-text h1 {
+        font-size: 40px;
+      }
+
+      .hero-text p {
+        font-size: 16px;
+      }
+    }
+
+    @media (max-width: 480px) {
+      .hero-text h1 {
+        font-size: 32px;
+      }
+
+      .hero-text p {
+        font-size: 15px;
+      }
+
+      .hero-text .btn-menu {
+        padding: 12px 20px;
+        font-size: 16px;
+      }
+
+      nav {
+        padding: 10px 15px;
+      }
+
+      .logo {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <nav>
+    <a href="index.html" class="logo">🍴 Restoran</a>
+    <div class="nav-links">
+      <a href="home.html">home</a>
+      <a href="menu.html">Menu</a>
+      <a href="contect.html">Contact</a>
+    </div>
+    <a href="booktable.html" class="btn-book">Book A Table</a>
+  </nav>
+
+  <section class="hero">
+    <div class="hero-text">
+      <h1>Enjoy Our <br> Delicious Meal</h1>
+      <p>We're thankful you've chosen our cafe. We hope you'll visit us again and again!</p>
+      <a href="menu.html" class="btn-menu">View Menu</a>
+    </div>
+    <div class="hero-image">
+    </div>
+  </section>
+</body>
+
+</html>
